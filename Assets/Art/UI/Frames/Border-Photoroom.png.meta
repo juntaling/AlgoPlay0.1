@@ -1,0 +1,1588 @@
+fileFormatVersion: 2
+guid: 2bf22040d9989684bbc49f36f8e0d82c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8937185607499590757
+    second: Border-Photoroom_0
+  - first:
+      213: -8118259116929285273
+    second: Border-Photoroom_1
+  - first:
+      213: 4976200971374765569
+    second: Border-Photoroom_2
+  - first:
+      213: -5696504000850347282
+    second: Border-Photoroom_3
+  - first:
+      213: 6984172833712587482
+    second: Border-Photoroom_4
+  - first:
+      213: -5538038141232747208
+    second: Border-Photoroom_5
+  - first:
+      213: 7045198342236829478
+    second: Border-Photoroom_6
+  - first:
+      213: -4490393249155576156
+    second: Border-Photoroom_7
+  - first:
+      213: -6508025814457974376
+    second: Border-Photoroom_8
+  - first:
+      213: -8760929430657642384
+    second: Border-Photoroom_9
+  - first:
+      213: -1745956400961553859
+    second: Border-Photoroom_10
+  - first:
+      213: 7998335718372634075
+    second: Border-Photoroom_11
+  - first:
+      213: 8633963950703444572
+    second: Border-Photoroom_12
+  - first:
+      213: -5453869097818017353
+    second: Border-Photoroom_13
+  - first:
+      213: -2779608918476618652
+    second: Border-Photoroom_14
+  - first:
+      213: 2649762765339932867
+    second: Border-Photoroom_15
+  - first:
+      213: -2877229587132441391
+    second: Border-Photoroom_16
+  - first:
+      213: -3085526761769985547
+    second: Border-Photoroom_17
+  - first:
+      213: 8380572293213232242
+    second: Border-Photoroom_18
+  - first:
+      213: -8023916161230364665
+    second: Border-Photoroom_19
+  - first:
+      213: 3251151319172069636
+    second: Border-Photoroom_20
+  - first:
+      213: 2744177938438838179
+    second: Border-Photoroom_21
+  - first:
+      213: -5610392632321703960
+    second: Border-Photoroom_22
+  - first:
+      213: -9162430755639658179
+    second: Border-Photoroom_23
+  - first:
+      213: -7890860660145935933
+    second: Border-Photoroom_24
+  - first:
+      213: 4310346495324013938
+    second: Border-Photoroom_25
+  - first:
+      213: 7054279966335264995
+    second: Border-Photoroom_26
+  - first:
+      213: -5769234068315808390
+    second: Border-Photoroom_27
+  - first:
+      213: 2089836813856172269
+    second: Border-Photoroom_28
+  - first:
+      213: -4637711314703955750
+    second: Border-Photoroom_29
+  - first:
+      213: 750502837954978648
+    second: Border-Photoroom_30
+  - first:
+      213: -7271977267996880791
+    second: Border-Photoroom_31
+  - first:
+      213: 4257798189274064483
+    second: Border-Photoroom_32
+  - first:
+      213: -1264739323393463566
+    second: Border-Photoroom_33
+  - first:
+      213: -8500735875667088438
+    second: Border-Photoroom_34
+  - first:
+      213: -7499320019934421969
+    second: Border-Photoroom_35
+  - first:
+      213: -994212626022291888
+    second: Border-Photoroom_36
+  - first:
+      213: 4790755922058277499
+    second: Border-Photoroom_37
+  - first:
+      213: 6075172661228555805
+    second: Border-Photoroom_38
+  - first:
+      213: 8891733609589101981
+    second: Border-Photoroom_39
+  - first:
+      213: -3161178697210443134
+    second: Border-Photoroom_40
+  - first:
+      213: 807209388867929482
+    second: Border-Photoroom_41
+  - first:
+      213: 707843015061383203
+    second: Border-Photoroom_42
+  - first:
+      213: -4318639416700789883
+    second: Border-Photoroom_43
+  - first:
+      213: 1752071006069817951
+    second: Border-Photoroom_44
+  - first:
+      213: -4001444803887386275
+    second: Border-Photoroom_45
+  - first:
+      213: -8684897686465193252
+    second: Border-Photoroom_46
+  - first:
+      213: -8725061466967443582
+    second: Border-Photoroom_47
+  - first:
+      213: -5443210279629572350
+    second: Border-Photoroom_48
+  - first:
+      213: 77450992442010829
+    second: Border-Photoroom_49
+  - first:
+      213: -9447980011328227
+    second: Border-Photoroom_50
+  - first:
+      213: -347282577634909388
+    second: Border-Photoroom_51
+  - first:
+      213: 3380192368614880950
+    second: Border-Photoroom_52
+  - first:
+      213: 1752452341612649407
+    second: Border-Photoroom_53
+  - first:
+      213: 6365838506331071338
+    second: Border-Photoroom_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Border-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1500
+        width: 1300
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c2fb275f2470c70800000000000000
+      internalID: 8937185607499590757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 896
+        width: 39
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7638ad47856265f80800000000000000
+      internalID: -8118259116929285273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 896
+        width: 41
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1062fbd1b640f0540800000000000000
+      internalID: 4976200971374765569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 896
+        width: 32
+        height: 631
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea39b7eac3f1f0b0800000000000000
+      internalID: -5696504000850347282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 896
+        width: 35
+        height: 631
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad24f534034cce060800000000000000
+      internalID: 6984172833712587482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 897
+        width: 31
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83de14ff6afe423b0800000000000000
+      internalID: -5538038141232747208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 895
+        width: 48
+        height: 633
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6277231b09295c160800000000000000
+      internalID: 7045198342236829478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1463
+        width: 134
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae054a812beea1c0800000000000000
+      internalID: -4490393249155576156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1411
+        width: 1229
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8910924b009dea5a0800000000000000
+      internalID: -6508025814457974376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1371
+        width: 26
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070d267a91dea6680800000000000000
+      internalID: -8760929430657642384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1328
+        width: 1228
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3afd5f57ed15c7e0800000000000000
+      internalID: -1745956400961553859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1298
+        width: 26
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd6be775fbcffe60800000000000000
+      internalID: 7998335718372634075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1233
+        width: 1228
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52053de77002d770800000000000000
+      internalID: 8633963950703444572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1246
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1b31d83f6ff44b0800000000000000
+      internalID: -5453869097818017353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1161
+        width: 26
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46481b76a68dc69d0800000000000000
+      internalID: -2779608918476618652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1151
+        width: 1228
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8b42f2239d5c420800000000000000
+      internalID: 2649762765339932867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 1101
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc1ab94fe60218d0800000000000000
+      internalID: -2877229587132441391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1072
+        width: 1229
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f91dbb02c10e25d0800000000000000
+      internalID: -3085526761769985547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1072
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c94773916cd4470800000000000000
+      internalID: 8380572293213232242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1045
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700295e83c255a090800000000000000
+      internalID: -8023916161230364665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 979
+        width: 1228
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4093b4246e86e1d20800000000000000
+      internalID: 3251151319172069636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1014
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a75c15bb47451620800000000000000
+      internalID: 2744177938438838179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 892
+        width: 1228
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8effef340a1e322b0800000000000000
+      internalID: -5610392632321703960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 927
+        width: 27
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39fbfab5c188d080800000000000000
+      internalID: -9162430755639658179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 897
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9a5e389080e7290800000000000000
+      internalID: -7890860660145935933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 673
+        width: 147
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27543a0ec4d61db30800000000000000
+      internalID: 4310346495324013938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 673
+        width: 149
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e861931146d5e160800000000000000
+      internalID: 7054279966335264995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 673
+        width: 157
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d54fb7e209fefa0800000000000000
+      internalID: -5769234068315808390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 673
+        width: 157
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de86e608287900d10800000000000000
+      internalID: 2089836813856172269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 673
+        width: 153
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8c244812a83afb0800000000000000
+      internalID: -4637711314703955750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 673
+        width: 158
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853aa33da525a6a00800000000000000
+      internalID: 750502837954978648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 673
+        width: 82
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960945e043fb41b90800000000000000
+      internalID: -7271977267996880791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 673
+        width: 84
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3666bf4f4ecb61b30800000000000000
+      internalID: 4257798189274064483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 673
+        width: 85
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa2aa7494eb27ee0800000000000000
+      internalID: -1264739323393463566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 673
+        width: 85
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acba17982c1570a80800000000000000
+      internalID: -8500735875667088438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 673
+        width: 83
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c55dacc201de790800000000000000
+      internalID: -7499320019934421969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 438
+        width: 147
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056abba52e8d332f0800000000000000
+      internalID: -994212626022291888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 438
+        width: 149
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72f1ebe02f2c7240800000000000000
+      internalID: 4790755922058277499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 438
+        width: 150
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e41b509595f4450800000000000000
+      internalID: 6075172661228555805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 438
+        width: 150
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95d5f48b98c56b70800000000000000
+      internalID: 8891733609589101981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_40
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 438
+        width: 153
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a4d3939bc3124d0800000000000000
+      internalID: -3161178697210443134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_41
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 438
+        width: 151
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8545d299a8c33b00800000000000000
+      internalID: 807209388867929482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_42
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 438
+        width: 82
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328a97dc873c2d900800000000000000
+      internalID: 707843015061383203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_43
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 438
+        width: 85
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b9c86e45c1114c0800000000000000
+      internalID: -4318639416700789883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_44
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 438
+        width: 84
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f528d021c4b905810800000000000000
+      internalID: 1752071006069817951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_45
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 437
+        width: 84
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51b5f3c6230878c0800000000000000
+      internalID: -4001444803887386275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_46
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 438
+        width: 83
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda51a7919b097780800000000000000
+      internalID: -8684897686465193252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_47
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 339
+        width: 1100
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287f4f9b2da5ae680800000000000000
+      internalID: -8725061466967443582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_48
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 335
+        width: 1071
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207bcec0715d574b0800000000000000
+      internalID: -5443210279629572350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_49
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 264
+        width: 1101
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcce10c6449231100800000000000000
+      internalID: 77450992442010829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_50
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 263
+        width: 1072
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d649bbc1f6edff0800000000000000
+      internalID: -9447980011328227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 192
+        width: 1100
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433a36be5543e2bf0800000000000000
+      internalID: -347282577634909388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_52
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 190
+        width: 1072
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6b6cbdc0bd8ee20800000000000000
+      internalID: 3380192368614880950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb9f9bae16f15810800000000000000
+      internalID: 1752452341612649407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Border-Photoroom_54
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 117
+        width: 1072
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63ed53d460085850800000000000000
+      internalID: 6365838506331071338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Border-Photoroom_0: 8937185607499590757
+      Border-Photoroom_1: -8118259116929285273
+      Border-Photoroom_10: -1745956400961553859
+      Border-Photoroom_11: 7998335718372634075
+      Border-Photoroom_12: 8633963950703444572
+      Border-Photoroom_13: -5453869097818017353
+      Border-Photoroom_14: -2779608918476618652
+      Border-Photoroom_15: 2649762765339932867
+      Border-Photoroom_16: -2877229587132441391
+      Border-Photoroom_17: -3085526761769985547
+      Border-Photoroom_18: 8380572293213232242
+      Border-Photoroom_19: -8023916161230364665
+      Border-Photoroom_2: 4976200971374765569
+      Border-Photoroom_20: 3251151319172069636
+      Border-Photoroom_21: 2744177938438838179
+      Border-Photoroom_22: -5610392632321703960
+      Border-Photoroom_23: -9162430755639658179
+      Border-Photoroom_24: -7890860660145935933
+      Border-Photoroom_25: 4310346495324013938
+      Border-Photoroom_26: 7054279966335264995
+      Border-Photoroom_27: -5769234068315808390
+      Border-Photoroom_28: 2089836813856172269
+      Border-Photoroom_29: -4637711314703955750
+      Border-Photoroom_3: -5696504000850347282
+      Border-Photoroom_30: 750502837954978648
+      Border-Photoroom_31: -7271977267996880791
+      Border-Photoroom_32: 4257798189274064483
+      Border-Photoroom_33: -1264739323393463566
+      Border-Photoroom_34: -8500735875667088438
+      Border-Photoroom_35: -7499320019934421969
+      Border-Photoroom_36: -994212626022291888
+      Border-Photoroom_37: 4790755922058277499
+      Border-Photoroom_38: 6075172661228555805
+      Border-Photoroom_39: 8891733609589101981
+      Border-Photoroom_4: 6984172833712587482
+      Border-Photoroom_40: -3161178697210443134
+      Border-Photoroom_41: 807209388867929482
+      Border-Photoroom_42: 707843015061383203
+      Border-Photoroom_43: -4318639416700789883
+      Border-Photoroom_44: 1752071006069817951
+      Border-Photoroom_45: -4001444803887386275
+      Border-Photoroom_46: -8684897686465193252
+      Border-Photoroom_47: -8725061466967443582
+      Border-Photoroom_48: -5443210279629572350
+      Border-Photoroom_49: 77450992442010829
+      Border-Photoroom_5: -5538038141232747208
+      Border-Photoroom_50: -9447980011328227
+      Border-Photoroom_51: -347282577634909388
+      Border-Photoroom_52: 3380192368614880950
+      Border-Photoroom_53: 1752452341612649407
+      Border-Photoroom_54: 6365838506331071338
+      Border-Photoroom_6: 7045198342236829478
+      Border-Photoroom_7: -4490393249155576156
+      Border-Photoroom_8: -6508025814457974376
+      Border-Photoroom_9: -8760929430657642384
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

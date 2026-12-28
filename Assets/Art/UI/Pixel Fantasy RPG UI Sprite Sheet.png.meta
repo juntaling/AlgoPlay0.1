@@ -1,0 +1,656 @@
+fileFormatVersion: 2
+guid: 679471639157e6c4d825295a09813e45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7507668230008494614
+    second: Pixel Fantasy RPG UI Sprite Sheet_0
+  - first:
+      213: -3351284175219784185
+    second: Pixel Fantasy RPG UI Sprite Sheet_1
+  - first:
+      213: 1593332184742004727
+    second: Pixel Fantasy RPG UI Sprite Sheet_2
+  - first:
+      213: 4557703686524610982
+    second: Pixel Fantasy RPG UI Sprite Sheet_3
+  - first:
+      213: -8476374533723263809
+    second: Pixel Fantasy RPG UI Sprite Sheet_4
+  - first:
+      213: -756966521770078146
+    second: Pixel Fantasy RPG UI Sprite Sheet_5
+  - first:
+      213: -2431170805050022638
+    second: Pixel Fantasy RPG UI Sprite Sheet_6
+  - first:
+      213: 1489393528668632661
+    second: Pixel Fantasy RPG UI Sprite Sheet_7
+  - first:
+      213: -6428380471271961919
+    second: Pixel Fantasy RPG UI Sprite Sheet_8
+  - first:
+      213: -6534983201306329208
+    second: Pixel Fantasy RPG UI Sprite Sheet_9
+  - first:
+      213: 902700277916367329
+    second: Pixel Fantasy RPG UI Sprite Sheet_10
+  - first:
+      213: -2202127270241786984
+    second: Pixel Fantasy RPG UI Sprite Sheet_11
+  - first:
+      213: -4689773546319625625
+    second: Pixel Fantasy RPG UI Sprite Sheet_12
+  - first:
+      213: -7816671482999742814
+    second: Pixel Fantasy RPG UI Sprite Sheet_13
+  - first:
+      213: -1732593805094550445
+    second: Pixel Fantasy RPG UI Sprite Sheet_14
+  - first:
+      213: -967891297077866881
+    second: Pixel Fantasy RPG UI Sprite Sheet_15
+  - first:
+      213: -4274128725681811780
+    second: Pixel Fantasy RPG UI Sprite Sheet_16
+  - first:
+      213: 6280803685162024221
+    second: Pixel Fantasy RPG UI Sprite Sheet_17
+  - first:
+      213: 4807891747639925660
+    second: Pixel Fantasy RPG UI Sprite Sheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 11
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 701
+        width: 842
+        height: 545
+      alignment: 9
+      pivot: {x: 0.059382424, y: 0.09174312}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdf126167b10ce4a8d50f5b68590523
+      internalID: -2091607443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 851
+        width: 387
+        height: 360
+      alignment: 9
+      pivot: {x: 0.12919897, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a84ac1d4a087b1e44ab9c404d55847be
+      internalID: -1285839900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 892
+        width: 11
+        height: 8
+      alignment: 9
+      pivot: {x: 4.5454545, y: 6.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fd6a2f99899f14ca16a2cebd33143d
+      internalID: 1593332184742004727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 689
+        width: 150
+        height: 190
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.2631579}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ba43966bd024f49bff51b744a5fe82
+      internalID: -2038198707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 482
+        width: 695
+        height: 242
+      alignment: 9
+      pivot: {x: 0.07194245, y: 0.20661157}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91561dbc6d225b14abc9362e3d58b397
+      internalID: -495292387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 681
+        width: 140
+        height: 166
+      alignment: 9
+      pivot: {x: 0.35714287, y: 0.30120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1199f10926016c4c9488342570a8c63
+      internalID: -1686778773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 496
+        width: 395
+        height: 158
+      alignment: 9
+      pivot: {x: 0.12658228, y: 0.3164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5ea92c99642b40afd65acb0abef1d
+      internalID: -158148040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 875
+        height: 481
+      alignment: 9
+      pivot: {x: 0.057142857, y: 0.103950106}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78940d761adb1684da21636f23257b2d
+      internalID: 1219640839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 476
+        width: 18
+        height: 15
+      alignment: 9
+      pivot: {x: 2.7777777, y: 3.3333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c765ec1cbb4eab94abe7f3f80ba28316
+      internalID: -6428380471271961919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 309
+        width: 247
+        height: 156
+      alignment: 9
+      pivot: {x: 0.20242915, y: 0.32051283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5e5280d00e1e445b1457e4ec1329a6
+      internalID: 685974492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 380
+        width: 55
+        height: 110
+      alignment: 9
+      pivot: {x: 0.90909094, y: 0.45454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa94c9ee8af7a494ba19334791db3982
+      internalID: 902700277916367329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 4
+        height: 15
+      alignment: 9
+      pivot: {x: 12.5, y: 3.3333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25f0e6a77ce14d42bb14f34006f9776
+      internalID: -2202127270241786984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 44
+        width: 238
+        height: 246
+      alignment: 9
+      pivot: {x: 0.21008404, y: 0.20325203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e30069fed2c683418189f03aa4b847f
+      internalID: -1691234953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 257
+        width: 27
+        height: 23
+      alignment: 9
+      pivot: {x: 1.8518518, y: 2.173913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2476a1dc5ff9c74785e7212192bb16f
+      internalID: -7816671482999742814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 0
+        width: 277
+        height: 290
+      alignment: 9
+      pivot: {x: 0.18050541, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c6175e953b43e42b83253a083d63b8
+      internalID: -1133073645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 129
+        width: 20
+        height: 25
+      alignment: 9
+      pivot: {x: 2.5, y: 2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f332fb7b43dc0294cad4e060ccc1a0e7
+      internalID: -967891297077866881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 88
+        width: 407
+        height: 140
+      alignment: 9
+      pivot: {x: 0.12285012, y: 0.35714287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d3ebe96cf1a3b48829f34aed7d78ab
+      internalID: -2001186343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 56
+        width: 9
+        height: 12
+      alignment: 9
+      pivot: {x: 5.5555553, y: 4.1666665}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9c8dbbb9c3161e4580fda84da946326
+      internalID: 6280803685162024221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Fantasy RPG UI Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 24
+        width: 10
+        height: 8
+      alignment: 9
+      pivot: {x: 5, y: 6.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a82b0ddcae314468652ca2dafb3892
+      internalID: 4807891747639925660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22505c2608bfc9c48aa10ac408005696
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":50.0,"y":0.78125},"pivotPixels":{"x":50.0,"y":50.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Fantasy RPG UI Sprite Sheet_0: -2091607443
+      Pixel Fantasy RPG UI Sprite Sheet_1: -1285839900
+      Pixel Fantasy RPG UI Sprite Sheet_10: 902700277916367329
+      Pixel Fantasy RPG UI Sprite Sheet_11: -2202127270241786984
+      Pixel Fantasy RPG UI Sprite Sheet_12: -1691234953
+      Pixel Fantasy RPG UI Sprite Sheet_13: -7816671482999742814
+      Pixel Fantasy RPG UI Sprite Sheet_14: -1133073645
+      Pixel Fantasy RPG UI Sprite Sheet_15: -967891297077866881
+      Pixel Fantasy RPG UI Sprite Sheet_16: -2001186343
+      Pixel Fantasy RPG UI Sprite Sheet_17: 6280803685162024221
+      Pixel Fantasy RPG UI Sprite Sheet_18: 4807891747639925660
+      Pixel Fantasy RPG UI Sprite Sheet_2: 1593332184742004727
+      Pixel Fantasy RPG UI Sprite Sheet_3: -2038198707
+      Pixel Fantasy RPG UI Sprite Sheet_4: -495292387
+      Pixel Fantasy RPG UI Sprite Sheet_5: -1686778773
+      Pixel Fantasy RPG UI Sprite Sheet_6: -158148040
+      Pixel Fantasy RPG UI Sprite Sheet_7: 1219640839
+      Pixel Fantasy RPG UI Sprite Sheet_8: -6428380471271961919
+      Pixel Fantasy RPG UI Sprite Sheet_9: 685974492
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

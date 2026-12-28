@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 6e10206cf2b8cde4d847dc4f00934689
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4470991582005592240
+    second: Icons-Photoroom_0
+  - first:
+      213: 3264666839895440637
+    second: Icons-Photoroom_1
+  - first:
+      213: -2568874568932166894
+    second: Icons-Photoroom_2
+  - first:
+      213: -2481981655720800467
+    second: Icons-Photoroom_3
+  - first:
+      213: 1271002709449984181
+    second: Icons-Photoroom_4
+  - first:
+      213: -1185687477768680879
+    second: Icons-Photoroom_5
+  - first:
+      213: -2943775484102102794
+    second: Icons-Photoroom_6
+  - first:
+      213: 4584841844063863015
+    second: Icons-Photoroom_7
+  - first:
+      213: 8886516850849539592
+    second: Icons-Photoroom_8
+  - first:
+      213: -4678056149779576262
+    second: Icons-Photoroom_9
+  - first:
+      213: -8699181728985817246
+    second: Icons-Photoroom_10
+  - first:
+      213: -7077020690119455914
+    second: Icons-Photoroom_11
+  - first:
+      213: 3104706571472498677
+    second: Icons-Photoroom_12
+  - first:
+      213: 6593830001344945690
+    second: Icons-Photoroom_13
+  - first:
+      213: -103596015271593537
+    second: Icons-Photoroom_14
+  - first:
+      213: 4785470471324603801
+    second: Icons-Photoroom_15
+  - first:
+      213: 2247985211414482101
+    second: Icons-Photoroom_16
+  - first:
+      213: -7661481500415147007
+    second: Icons-Photoroom_17
+  - first:
+      213: -3684816878816175202
+    second: Icons-Photoroom_18
+  - first:
+      213: 2822482633724476695
+    second: Icons-Photoroom_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icons-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 998
+        width: 283
+        height: 602
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f7bc038d8d3f1c0800000000000000
+      internalID: -4470991582005592240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1001
+        width: 196
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcf6f5a13d6e4d20800000000000000
+      internalID: 3264666839895440637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1006
+        width: 187
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2137346a036895cd0800000000000000
+      internalID: -2568874568932166894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 989
+        width: 163
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc9bf85da3e8dd0800000000000000
+      internalID: -2481981655720800467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 990
+        width: 205
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8435dea3283a110800000000000000
+      internalID: 1271002709449984181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 991
+        width: 189
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a08f065879b8fe0800000000000000
+      internalID: -1185687477768680879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 991
+        width: 217
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f037934bcb9527d0800000000000000
+      internalID: -2943775484102102794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 984
+        width: 181
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e006ca9d51a0af30800000000000000
+      internalID: 4584841844063863015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 1024
+        width: 162
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806e8693eff335b70800000000000000
+      internalID: 8886516850849539592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 1020
+        width: 170
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a8e0997b4341fb0800000000000000
+      internalID: -4678056149779576262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 684
+        width: 215
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f5b37ce4c464780800000000000000
+      internalID: -8699181728985817246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 684
+        width: 215
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b07519d2f59cd90800000000000000
+      internalID: -7077020690119455914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 683
+        width: 217
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff60746d22261b20800000000000000
+      internalID: 3104706571472498677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 684
+        width: 214
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e9a7b537df18b50800000000000000
+      internalID: 6593830001344945690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 684
+        width: 214
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9379519f3ff8ef0800000000000000
+      internalID: -103596015271593537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 717
+        height: 595
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9959c660a08696240800000000000000
+      internalID: 4785470471324603801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 408
+        width: 154
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc01b2b3a2723f10800000000000000
+      internalID: 2247985211414482101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 410
+        width: 200
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104478aea23fca590800000000000000
+      internalID: -7661481500415147007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 410
+        width: 183
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b5ccb5296ecdcc0800000000000000
+      internalID: -3684816878816175202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icons-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 418
+        width: 171
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d3bdf40097b2720800000000000000
+      internalID: 2822482633724476695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b5683396a6bf8f4c86594064dc04387
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icons-Photoroom_0: -4470991582005592240
+      Icons-Photoroom_1: 3264666839895440637
+      Icons-Photoroom_10: -8699181728985817246
+      Icons-Photoroom_11: -7077020690119455914
+      Icons-Photoroom_12: 3104706571472498677
+      Icons-Photoroom_13: 6593830001344945690
+      Icons-Photoroom_14: -103596015271593537
+      Icons-Photoroom_15: 4785470471324603801
+      Icons-Photoroom_16: 2247985211414482101
+      Icons-Photoroom_17: -7661481500415147007
+      Icons-Photoroom_18: -3684816878816175202
+      Icons-Photoroom_19: 2822482633724476695
+      Icons-Photoroom_2: -2568874568932166894
+      Icons-Photoroom_3: -2481981655720800467
+      Icons-Photoroom_4: 1271002709449984181
+      Icons-Photoroom_5: -1185687477768680879
+      Icons-Photoroom_6: -2943775484102102794
+      Icons-Photoroom_7: 4584841844063863015
+      Icons-Photoroom_8: 8886516850849539592
+      Icons-Photoroom_9: -4678056149779576262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

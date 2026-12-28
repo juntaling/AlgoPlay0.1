@@ -1,0 +1,724 @@
+fileFormatVersion: 2
+guid: b9adf31b7f4d1ff42804dc75b99f5b80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6043926114702867904
+    second: USTP Alubijid Main Campus Emblem-Photoroom_0
+  - first:
+      213: -5349576545414248277
+    second: USTP Alubijid Main Campus Emblem-Photoroom_1
+  - first:
+      213: 242132836616020300
+    second: USTP Alubijid Main Campus Emblem-Photoroom_2
+  - first:
+      213: 3696000422368304823
+    second: USTP Alubijid Main Campus Emblem-Photoroom_3
+  - first:
+      213: 6528347904381562928
+    second: USTP Alubijid Main Campus Emblem-Photoroom_4
+  - first:
+      213: -195870511722984635
+    second: USTP Alubijid Main Campus Emblem-Photoroom_5
+  - first:
+      213: -4920885773746688050
+    second: USTP Alubijid Main Campus Emblem-Photoroom_6
+  - first:
+      213: -2972871744584850728
+    second: USTP Alubijid Main Campus Emblem-Photoroom_7
+  - first:
+      213: 324764091257747216
+    second: USTP Alubijid Main Campus Emblem-Photoroom_8
+  - first:
+      213: -5978125656590612726
+    second: USTP Alubijid Main Campus Emblem-Photoroom_9
+  - first:
+      213: -8462943137784986919
+    second: USTP Alubijid Main Campus Emblem-Photoroom_10
+  - first:
+      213: 2047727190874864651
+    second: USTP Alubijid Main Campus Emblem-Photoroom_11
+  - first:
+      213: 3696893588547293552
+    second: USTP Alubijid Main Campus Emblem-Photoroom_12
+  - first:
+      213: -1039394532824241675
+    second: USTP Alubijid Main Campus Emblem-Photoroom_13
+  - first:
+      213: -759666231890500800
+    second: USTP Alubijid Main Campus Emblem-Photoroom_14
+  - first:
+      213: 4657184862279021376
+    second: USTP Alubijid Main Campus Emblem-Photoroom_15
+  - first:
+      213: -5202271686036245415
+    second: USTP Alubijid Main Campus Emblem-Photoroom_16
+  - first:
+      213: 3455455289164005198
+    second: USTP Alubijid Main Campus Emblem-Photoroom_17
+  - first:
+      213: 5108086459728855305
+    second: USTP Alubijid Main Campus Emblem-Photoroom_18
+  - first:
+      213: -846411847651244128
+    second: USTP Alubijid Main Campus Emblem-Photoroom_19
+  - first:
+      213: -7066326148336530849
+    second: USTP Alubijid Main Campus Emblem-Photoroom_20
+  - first:
+      213: 8622139817650869840
+    second: USTP Alubijid Main Campus Emblem-Photoroom_21
+  - first:
+      213: -5978140887924829203
+    second: USTP Alubijid Main Campus Emblem-Photoroom_22
+  - first:
+      213: 3362740991935854954
+    second: USTP Alubijid Main Campus Emblem-Photoroom_23
+  - first:
+      213: -5201554308785548606
+    second: USTP Alubijid Main Campus Emblem-Photoroom_24
+  - first:
+      213: -199733562738354496
+    second: USTP Alubijid Main Campus Emblem-Photoroom_25
+  - first:
+      213: -1617048604500387002
+    second: USTP Alubijid Main Campus Emblem-Photoroom_26
+  - first:
+      213: -5341941843632763166
+    second: USTP Alubijid Main Campus Emblem-Photoroom_27
+  - first:
+      213: 5182359195715881821
+    second: USTP Alubijid Main Campus Emblem-Photoroom_28
+  - first:
+      213: -637423857121670264
+    second: USTP Alubijid Main Campus Emblem-Photoroom_29
+  - first:
+      213: -8171419607725220694
+    second: USTP Alubijid Main Campus Emblem-Photoroom_30
+  - first:
+      213: -289132305661981041
+    second: USTP Alubijid Main Campus Emblem-Photoroom_31
+  - first:
+      213: -1773339867865380445
+    second: USTP Alubijid Main Campus Emblem-Photoroom_32
+  - first:
+      213: 3321646319209940857
+    second: USTP Alubijid Main Campus Emblem-Photoroom_33
+  - first:
+      213: -3396887228333918820
+    second: USTP Alubijid Main Campus Emblem-Photoroom_34
+  - first:
+      213: 5337371550078455101
+    second: USTP Alubijid Main Campus Emblem-Photoroom_35
+  - first:
+      213: 5814646969969280839
+    second: USTP Alubijid Main Campus Emblem-Photoroom_36
+  - first:
+      213: -2451464293374907640
+    second: USTP Alubijid Main Campus Emblem-Photoroom_37
+  - first:
+      213: 7791200785054327315
+    second: USTP Alubijid Main Campus Emblem-Photoroom_38
+  - first:
+      213: -4661373480795973245
+    second: USTP Alubijid Main Campus Emblem-Photoroom_39
+  - first:
+      213: -741229702530157493
+    second: USTP Alubijid Main Campus Emblem-Photoroom_40
+  - first:
+      213: 3416971075673852340
+    second: USTP Alubijid Main Campus Emblem-Photoroom_41
+  - first:
+      213: 7241897726156548949
+    second: USTP Alubijid Main Campus Emblem-Photoroom_42
+  - first:
+      213: -8831103212933189918
+    second: USTP Alubijid Main Campus Emblem-Photoroom_43
+  - first:
+      213: -7855823752893021234
+    second: USTP Alubijid Main Campus Emblem-Photoroom_44
+  - first:
+      213: -4106520517195833698
+    second: USTP Alubijid Main Campus Emblem-Photoroom_45
+  - first:
+      213: 8227734614931247082
+    second: USTP Alubijid Main Campus Emblem-Photoroom_46
+  - first:
+      213: -4244972202860793820
+    second: USTP Alubijid Main Campus Emblem-Photoroom_47
+  - first:
+      213: -2747721360678330419
+    second: USTP Alubijid Main Campus Emblem-Photoroom_48
+  - first:
+      213: -7156184763250968746
+    second: USTP Alubijid Main Campus Emblem-Photoroom_49
+  - first:
+      213: 8197130318464291674
+    second: USTP Alubijid Main Campus Emblem-Photoroom_50
+  - first:
+      213: -1931670548917806639
+    second: USTP Alubijid Main Campus Emblem-Photoroom_51
+  - first:
+      213: -751667792388471969
+    second: USTP Alubijid Main Campus Emblem-Photoroom_52
+  - first:
+      213: -8818111874069683242
+    second: USTP Alubijid Main Campus Emblem-Photoroom_53
+  - first:
+      213: -4708731192927263936
+    second: USTP Alubijid Main Campus Emblem-Photoroom_54
+  - first:
+      213: 5391547814087825853
+    second: USTP Alubijid Main Campus Emblem-Photoroom_55
+  - first:
+      213: 2662491657791663701
+    second: USTP Alubijid Main Campus Emblem-Photoroom_56
+  - first:
+      213: 7576941922724958836
+    second: USTP Alubijid Main Campus Emblem-Photoroom_57
+  - first:
+      213: -5550229113012655020
+    second: USTP Alubijid Main Campus Emblem-Photoroom_58
+  - first:
+      213: 7706911197178535577
+    second: USTP Alubijid Main Campus Emblem-Photoroom_59
+  - first:
+      213: 1799186413881034381
+    second: USTP Alubijid Main Campus Emblem-Photoroom_60
+  - first:
+      213: 1223910701678174274
+    second: USTP Alubijid Main Campus Emblem-Photoroom_61
+  - first:
+      213: -3094153927799226568
+    second: USTP Alubijid Main Campus Emblem-Photoroom_62
+  - first:
+      213: -8218048129963558842
+    second: USTP Alubijid Main Campus Emblem-Photoroom_63
+  - first:
+      213: 5135654296877215586
+    second: USTP Alubijid Main Campus Emblem-Photoroom_64
+  - first:
+      213: 4630364519200579671
+    second: USTP Alubijid Main Campus Emblem-Photoroom_65
+  - first:
+      213: -3512957216505759615
+    second: USTP Alubijid Main Campus Emblem-Photoroom_66
+  - first:
+      213: -7260480095567241754
+    second: USTP Alubijid Main Campus Emblem-Photoroom_67
+  - first:
+      213: 3850383758824625880
+    second: USTP Alubijid Main Campus Emblem-Photoroom_68
+  - first:
+      213: 5449202706214438931
+    second: USTP Alubijid Main Campus Emblem-Photoroom_69
+  - first:
+      213: 8826207933450465860
+    second: USTP Alubijid Main Campus Emblem-Photoroom_70
+  - first:
+      213: 2590135753934138828
+    second: USTP Alubijid Main Campus Emblem-Photoroom_71
+  - first:
+      213: -9111655666957672254
+    second: USTP Alubijid Main Campus Emblem-Photoroom_72
+  - first:
+      213: 7273488318428006398
+    second: USTP Alubijid Main Campus Emblem-Photoroom_73
+  - first:
+      213: -2204164009161137066
+    second: USTP Alubijid Main Campus Emblem-Photoroom_74
+  - first:
+      213: 2116175936101029857
+    second: USTP Alubijid Main Campus Emblem-Photoroom_75
+  - first:
+      213: -8952309284113146288
+    second: USTP Alubijid Main Campus Emblem-Photoroom_76
+  - first:
+      213: 5007636872533978824
+    second: USTP Alubijid Main Campus Emblem-Photoroom_77
+  - first:
+      213: 1864864901416383336
+    second: USTP Alubijid Main Campus Emblem-Photoroom_78
+  - first:
+      213: -4315245417082488540
+    second: USTP Alubijid Main Campus Emblem-Photoroom_79
+  - first:
+      213: 4560119459991897611
+    second: USTP Alubijid Main Campus Emblem-Photoroom_80
+  - first:
+      213: 447783932849826124
+    second: USTP Alubijid Main Campus Emblem-Photoroom_81
+  - first:
+      213: 8587788289107382040
+    second: USTP Alubijid Main Campus Emblem-Photoroom_82
+  - first:
+      213: -5408655471486462858
+    second: USTP Alubijid Main Campus Emblem-Photoroom_83
+  - first:
+      213: 6430288475247706215
+    second: USTP Alubijid Main Campus Emblem-Photoroom_84
+  - first:
+      213: -4146939096471531432
+    second: USTP Alubijid Main Campus Emblem-Photoroom_85
+  - first:
+      213: -115026709359861178
+    second: USTP Alubijid Main Campus Emblem-Photoroom_86
+  - first:
+      213: 173940682150265015
+    second: USTP Alubijid Main Campus Emblem-Photoroom_87
+  - first:
+      213: 5685648140696692765
+    second: USTP Alubijid Main Campus Emblem-Photoroom_88
+  - first:
+      213: 7612668632833741342
+    second: USTP Alubijid Main Campus Emblem-Photoroom_89
+  - first:
+      213: 1589595929154025616
+    second: USTP Alubijid Main Campus Emblem-Photoroom_90
+  - first:
+      213: -3821255662336664631
+    second: USTP Alubijid Main Campus Emblem-Photoroom_91
+  - first:
+      213: -5962629290293819593
+    second: USTP Alubijid Main Campus Emblem-Photoroom_92
+  - first:
+      213: -4832031683051240091
+    second: USTP Alubijid Main Campus Emblem-Photoroom_93
+  - first:
+      213: -8883676970587491997
+    second: USTP Alubijid Main Campus Emblem-Photoroom_94
+  - first:
+      213: -3738231192524410682
+    second: USTP Alubijid Main Campus Emblem-Photoroom_95
+  - first:
+      213: -5148525550876263475
+    second: USTP Alubijid Main Campus Emblem-Photoroom_96
+  - first:
+      213: 5334668600351670421
+    second: USTP Alubijid Main Campus Emblem-Photoroom_97
+  - first:
+      213: -2851543222063474571
+    second: USTP Alubijid Main Campus Emblem-Photoroom_98
+  - first:
+      213: -4383742241213401642
+    second: USTP Alubijid Main Campus Emblem-Photoroom_99
+  - first:
+      213: -5208798897778884436
+    second: USTP Alubijid Main Campus Emblem-Photoroom_100
+  - first:
+      213: 1276642940803334024
+    second: USTP Alubijid Main Campus Emblem-Photoroom_101
+  - first:
+      213: 3835207576991407512
+    second: USTP Alubijid Main Campus Emblem-Photoroom_102
+  - first:
+      213: 8808662217811546447
+    second: USTP Alubijid Main Campus Emblem-Photoroom_103
+  - first:
+      213: 8842738819640823524
+    second: USTP Alubijid Main Campus Emblem-Photoroom_104
+  - first:
+      213: -7897096810353290528
+    second: USTP Alubijid Main Campus Emblem-Photoroom_105
+  - first:
+      213: -4780648776572236278
+    second: USTP Alubijid Main Campus Emblem-Photoroom_106
+  - first:
+      213: -1069085490495360169
+    second: USTP Alubijid Main Campus Emblem-Photoroom_107
+  - first:
+      213: -5623955831409255716
+    second: USTP Alubijid Main Campus Emblem-Photoroom_108
+  - first:
+      213: -4328197297092828109
+    second: USTP Alubijid Main Campus Emblem-Photoroom_109
+  - first:
+      213: -6139865638643981349
+    second: USTP Alubijid Main Campus Emblem-Photoroom_110
+  - first:
+      213: 4985057328483159160
+    second: USTP Alubijid Main Campus Emblem-Photoroom_111
+  - first:
+      213: -2684076977767598063
+    second: USTP Alubijid Main Campus Emblem-Photoroom_112
+  - first:
+      213: -6981137966403612235
+    second: USTP Alubijid Main Campus Emblem-Photoroom_113
+  - first:
+      213: 1017889115269081129
+    second: USTP Alubijid Main Campus Emblem-Photoroom_114
+  - first:
+      213: 1240105766715106855
+    second: USTP Alubijid Main Campus Emblem-Photoroom_115
+  - first:
+      213: -796844447461474616
+    second: USTP Alubijid Main Campus Emblem-Photoroom_116
+  - first:
+      213: -4221246216207643327
+    second: USTP Alubijid Main Campus Emblem-Photoroom_117
+  - first:
+      213: 2313390451419962356
+    second: USTP Alubijid Main Campus Emblem-Photoroom_118
+  - first:
+      213: 2179121211571881727
+    second: USTP Alubijid Main Campus Emblem-Photoroom_119
+  - first:
+      213: 9190766827119420569
+    second: USTP Alubijid Main Campus Emblem-Photoroom_120
+  - first:
+      213: 6389683335787974159
+    second: USTP Alubijid Main Campus Emblem-Photoroom_121
+  - first:
+      213: 3947375289829982302
+    second: USTP Alubijid Main Campus Emblem-Photoroom_122
+  - first:
+      213: 5083877994806559416
+    second: USTP Alubijid Main Campus Emblem-Photoroom_123
+  - first:
+      213: 6545402509078911347
+    second: USTP Alubijid Main Campus Emblem-Photoroom_124
+  - first:
+      213: 3031896923815630792
+    second: USTP Alubijid Main Campus Emblem-Photoroom_125
+  - first:
+      213: 6060265683654379766
+    second: USTP Alubijid Main Campus Emblem-Photoroom_126
+  - first:
+      213: -7007664376858352069
+    second: USTP Alubijid Main Campus Emblem-Photoroom_127
+  - first:
+      213: 4813209578155913953
+    second: USTP Alubijid Main Campus Emblem-Photoroom_128
+  - first:
+      213: -6018784455504482851
+    second: USTP Alubijid Main Campus Emblem-Photoroom_129
+  - first:
+      213: 3708482989003601302
+    second: USTP Alubijid Main Campus Emblem-Photoroom_130
+  - first:
+      213: -3796699801566880058
+    second: USTP Alubijid Main Campus Emblem-Photoroom_131
+  - first:
+      213: -5630367185217009096
+    second: USTP Alubijid Main Campus Emblem-Photoroom_132
+  - first:
+      213: 1185206174419131044
+    second: USTP Alubijid Main Campus Emblem-Photoroom_133
+  - first:
+      213: 1181422889373237309
+    second: USTP Alubijid Main Campus Emblem-Photoroom_134
+  - first:
+      213: 241140689015926844
+    second: USTP Alubijid Main Campus Emblem-Photoroom_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: USTP Alubijid Main Campus Emblem-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 74
+        width: 952
+        height: 1137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042cd648839af1ca0800000000000000
+      internalID: -6043926114702867904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 384c20fe9c59f214d8a4ee9e594fd070
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      USTP Alubijid Main Campus Emblem-Photoroom_0: -6043926114702867904
+      USTP Alubijid Main Campus Emblem-Photoroom_1: -5349576545414248277
+      USTP Alubijid Main Campus Emblem-Photoroom_10: -8462943137784986919
+      USTP Alubijid Main Campus Emblem-Photoroom_100: -5208798897778884436
+      USTP Alubijid Main Campus Emblem-Photoroom_101: 1276642940803334024
+      USTP Alubijid Main Campus Emblem-Photoroom_102: 3835207576991407512
+      USTP Alubijid Main Campus Emblem-Photoroom_103: 8808662217811546447
+      USTP Alubijid Main Campus Emblem-Photoroom_104: 8842738819640823524
+      USTP Alubijid Main Campus Emblem-Photoroom_105: -7897096810353290528
+      USTP Alubijid Main Campus Emblem-Photoroom_106: -4780648776572236278
+      USTP Alubijid Main Campus Emblem-Photoroom_107: -1069085490495360169
+      USTP Alubijid Main Campus Emblem-Photoroom_108: -5623955831409255716
+      USTP Alubijid Main Campus Emblem-Photoroom_109: -4328197297092828109
+      USTP Alubijid Main Campus Emblem-Photoroom_11: 2047727190874864651
+      USTP Alubijid Main Campus Emblem-Photoroom_110: -6139865638643981349
+      USTP Alubijid Main Campus Emblem-Photoroom_111: 4985057328483159160
+      USTP Alubijid Main Campus Emblem-Photoroom_112: -2684076977767598063
+      USTP Alubijid Main Campus Emblem-Photoroom_113: -6981137966403612235
+      USTP Alubijid Main Campus Emblem-Photoroom_114: 1017889115269081129
+      USTP Alubijid Main Campus Emblem-Photoroom_115: 1240105766715106855
+      USTP Alubijid Main Campus Emblem-Photoroom_116: -796844447461474616
+      USTP Alubijid Main Campus Emblem-Photoroom_117: -4221246216207643327
+      USTP Alubijid Main Campus Emblem-Photoroom_118: 2313390451419962356
+      USTP Alubijid Main Campus Emblem-Photoroom_119: 2179121211571881727
+      USTP Alubijid Main Campus Emblem-Photoroom_12: 3696893588547293552
+      USTP Alubijid Main Campus Emblem-Photoroom_120: 9190766827119420569
+      USTP Alubijid Main Campus Emblem-Photoroom_121: 6389683335787974159
+      USTP Alubijid Main Campus Emblem-Photoroom_122: 3947375289829982302
+      USTP Alubijid Main Campus Emblem-Photoroom_123: 5083877994806559416
+      USTP Alubijid Main Campus Emblem-Photoroom_124: 6545402509078911347
+      USTP Alubijid Main Campus Emblem-Photoroom_125: 3031896923815630792
+      USTP Alubijid Main Campus Emblem-Photoroom_126: 6060265683654379766
+      USTP Alubijid Main Campus Emblem-Photoroom_127: -7007664376858352069
+      USTP Alubijid Main Campus Emblem-Photoroom_128: 4813209578155913953
+      USTP Alubijid Main Campus Emblem-Photoroom_129: -6018784455504482851
+      USTP Alubijid Main Campus Emblem-Photoroom_13: -1039394532824241675
+      USTP Alubijid Main Campus Emblem-Photoroom_130: 3708482989003601302
+      USTP Alubijid Main Campus Emblem-Photoroom_131: -3796699801566880058
+      USTP Alubijid Main Campus Emblem-Photoroom_132: -5630367185217009096
+      USTP Alubijid Main Campus Emblem-Photoroom_133: 1185206174419131044
+      USTP Alubijid Main Campus Emblem-Photoroom_134: 1181422889373237309
+      USTP Alubijid Main Campus Emblem-Photoroom_135: 241140689015926844
+      USTP Alubijid Main Campus Emblem-Photoroom_14: -759666231890500800
+      USTP Alubijid Main Campus Emblem-Photoroom_15: 4657184862279021376
+      USTP Alubijid Main Campus Emblem-Photoroom_16: -5202271686036245415
+      USTP Alubijid Main Campus Emblem-Photoroom_17: 3455455289164005198
+      USTP Alubijid Main Campus Emblem-Photoroom_18: 5108086459728855305
+      USTP Alubijid Main Campus Emblem-Photoroom_19: -846411847651244128
+      USTP Alubijid Main Campus Emblem-Photoroom_2: 242132836616020300
+      USTP Alubijid Main Campus Emblem-Photoroom_20: -7066326148336530849
+      USTP Alubijid Main Campus Emblem-Photoroom_21: 8622139817650869840
+      USTP Alubijid Main Campus Emblem-Photoroom_22: -5978140887924829203
+      USTP Alubijid Main Campus Emblem-Photoroom_23: 3362740991935854954
+      USTP Alubijid Main Campus Emblem-Photoroom_24: -5201554308785548606
+      USTP Alubijid Main Campus Emblem-Photoroom_25: -199733562738354496
+      USTP Alubijid Main Campus Emblem-Photoroom_26: -1617048604500387002
+      USTP Alubijid Main Campus Emblem-Photoroom_27: -5341941843632763166
+      USTP Alubijid Main Campus Emblem-Photoroom_28: 5182359195715881821
+      USTP Alubijid Main Campus Emblem-Photoroom_29: -637423857121670264
+      USTP Alubijid Main Campus Emblem-Photoroom_3: 3696000422368304823
+      USTP Alubijid Main Campus Emblem-Photoroom_30: -8171419607725220694
+      USTP Alubijid Main Campus Emblem-Photoroom_31: -289132305661981041
+      USTP Alubijid Main Campus Emblem-Photoroom_32: -1773339867865380445
+      USTP Alubijid Main Campus Emblem-Photoroom_33: 3321646319209940857
+      USTP Alubijid Main Campus Emblem-Photoroom_34: -3396887228333918820
+      USTP Alubijid Main Campus Emblem-Photoroom_35: 5337371550078455101
+      USTP Alubijid Main Campus Emblem-Photoroom_36: 5814646969969280839
+      USTP Alubijid Main Campus Emblem-Photoroom_37: -2451464293374907640
+      USTP Alubijid Main Campus Emblem-Photoroom_38: 7791200785054327315
+      USTP Alubijid Main Campus Emblem-Photoroom_39: -4661373480795973245
+      USTP Alubijid Main Campus Emblem-Photoroom_4: 6528347904381562928
+      USTP Alubijid Main Campus Emblem-Photoroom_40: -741229702530157493
+      USTP Alubijid Main Campus Emblem-Photoroom_41: 3416971075673852340
+      USTP Alubijid Main Campus Emblem-Photoroom_42: 7241897726156548949
+      USTP Alubijid Main Campus Emblem-Photoroom_43: -8831103212933189918
+      USTP Alubijid Main Campus Emblem-Photoroom_44: -7855823752893021234
+      USTP Alubijid Main Campus Emblem-Photoroom_45: -4106520517195833698
+      USTP Alubijid Main Campus Emblem-Photoroom_46: 8227734614931247082
+      USTP Alubijid Main Campus Emblem-Photoroom_47: -4244972202860793820
+      USTP Alubijid Main Campus Emblem-Photoroom_48: -2747721360678330419
+      USTP Alubijid Main Campus Emblem-Photoroom_49: -7156184763250968746
+      USTP Alubijid Main Campus Emblem-Photoroom_5: -195870511722984635
+      USTP Alubijid Main Campus Emblem-Photoroom_50: 8197130318464291674
+      USTP Alubijid Main Campus Emblem-Photoroom_51: -1931670548917806639
+      USTP Alubijid Main Campus Emblem-Photoroom_52: -751667792388471969
+      USTP Alubijid Main Campus Emblem-Photoroom_53: -8818111874069683242
+      USTP Alubijid Main Campus Emblem-Photoroom_54: -4708731192927263936
+      USTP Alubijid Main Campus Emblem-Photoroom_55: 5391547814087825853
+      USTP Alubijid Main Campus Emblem-Photoroom_56: 2662491657791663701
+      USTP Alubijid Main Campus Emblem-Photoroom_57: 7576941922724958836
+      USTP Alubijid Main Campus Emblem-Photoroom_58: -5550229113012655020
+      USTP Alubijid Main Campus Emblem-Photoroom_59: 7706911197178535577
+      USTP Alubijid Main Campus Emblem-Photoroom_6: -4920885773746688050
+      USTP Alubijid Main Campus Emblem-Photoroom_60: 1799186413881034381
+      USTP Alubijid Main Campus Emblem-Photoroom_61: 1223910701678174274
+      USTP Alubijid Main Campus Emblem-Photoroom_62: -3094153927799226568
+      USTP Alubijid Main Campus Emblem-Photoroom_63: -8218048129963558842
+      USTP Alubijid Main Campus Emblem-Photoroom_64: 5135654296877215586
+      USTP Alubijid Main Campus Emblem-Photoroom_65: 4630364519200579671
+      USTP Alubijid Main Campus Emblem-Photoroom_66: -3512957216505759615
+      USTP Alubijid Main Campus Emblem-Photoroom_67: -7260480095567241754
+      USTP Alubijid Main Campus Emblem-Photoroom_68: 3850383758824625880
+      USTP Alubijid Main Campus Emblem-Photoroom_69: 5449202706214438931
+      USTP Alubijid Main Campus Emblem-Photoroom_7: -2972871744584850728
+      USTP Alubijid Main Campus Emblem-Photoroom_70: 8826207933450465860
+      USTP Alubijid Main Campus Emblem-Photoroom_71: 2590135753934138828
+      USTP Alubijid Main Campus Emblem-Photoroom_72: -9111655666957672254
+      USTP Alubijid Main Campus Emblem-Photoroom_73: 7273488318428006398
+      USTP Alubijid Main Campus Emblem-Photoroom_74: -2204164009161137066
+      USTP Alubijid Main Campus Emblem-Photoroom_75: 2116175936101029857
+      USTP Alubijid Main Campus Emblem-Photoroom_76: -8952309284113146288
+      USTP Alubijid Main Campus Emblem-Photoroom_77: 5007636872533978824
+      USTP Alubijid Main Campus Emblem-Photoroom_78: 1864864901416383336
+      USTP Alubijid Main Campus Emblem-Photoroom_79: -4315245417082488540
+      USTP Alubijid Main Campus Emblem-Photoroom_8: 324764091257747216
+      USTP Alubijid Main Campus Emblem-Photoroom_80: 4560119459991897611
+      USTP Alubijid Main Campus Emblem-Photoroom_81: 447783932849826124
+      USTP Alubijid Main Campus Emblem-Photoroom_82: 8587788289107382040
+      USTP Alubijid Main Campus Emblem-Photoroom_83: -5408655471486462858
+      USTP Alubijid Main Campus Emblem-Photoroom_84: 6430288475247706215
+      USTP Alubijid Main Campus Emblem-Photoroom_85: -4146939096471531432
+      USTP Alubijid Main Campus Emblem-Photoroom_86: -115026709359861178
+      USTP Alubijid Main Campus Emblem-Photoroom_87: 173940682150265015
+      USTP Alubijid Main Campus Emblem-Photoroom_88: 5685648140696692765
+      USTP Alubijid Main Campus Emblem-Photoroom_89: 7612668632833741342
+      USTP Alubijid Main Campus Emblem-Photoroom_9: -5978125656590612726
+      USTP Alubijid Main Campus Emblem-Photoroom_90: 1589595929154025616
+      USTP Alubijid Main Campus Emblem-Photoroom_91: -3821255662336664631
+      USTP Alubijid Main Campus Emblem-Photoroom_92: -5962629290293819593
+      USTP Alubijid Main Campus Emblem-Photoroom_93: -4832031683051240091
+      USTP Alubijid Main Campus Emblem-Photoroom_94: -8883676970587491997
+      USTP Alubijid Main Campus Emblem-Photoroom_95: -3738231192524410682
+      USTP Alubijid Main Campus Emblem-Photoroom_96: -5148525550876263475
+      USTP Alubijid Main Campus Emblem-Photoroom_97: 5334668600351670421
+      USTP Alubijid Main Campus Emblem-Photoroom_98: -2851543222063474571
+      USTP Alubijid Main Campus Emblem-Photoroom_99: -4383742241213401642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

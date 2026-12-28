@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 898d8fed213718a4cbbcd5304f0868b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8234364936481813566
+    second: Female Warrior Sprite-Photoroom_0
+  - first:
+      213: 3174310686317981780
+    second: Female Warrior Sprite-Photoroom_1
+  - first:
+      213: 2771925749905142283
+    second: Female Warrior Sprite-Photoroom_2
+  - first:
+      213: 3105975833090273825
+    second: Female Warrior Sprite-Photoroom_3
+  - first:
+      213: 7278389982557771866
+    second: Female Warrior Sprite-Photoroom_4
+  - first:
+      213: -1650800460384763150
+    second: Female Warrior Sprite-Photoroom_5
+  - first:
+      213: -3647038362602179569
+    second: Female Warrior Sprite-Photoroom_6
+  - first:
+      213: -8422539421308706423
+    second: Female Warrior Sprite-Photoroom_7
+  - first:
+      213: 979594525198796786
+    second: Female Warrior Sprite-Photoroom_8
+  - first:
+      213: -9036178761906669721
+    second: Female Warrior Sprite-Photoroom_9
+  - first:
+      213: 7196882104985043606
+    second: Female Warrior Sprite-Photoroom_10
+  - first:
+      213: -9220686850700075722
+    second: Female Warrior Sprite-Photoroom_11
+  - first:
+      213: 893436079233790302
+    second: Female Warrior Sprite-Photoroom_12
+  - first:
+      213: -4648645587885153704
+    second: Female Warrior Sprite-Photoroom_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female-Intro
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 780
+        width: 555
+        height: 676
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbc112c7b8a9bd80800000000000000
+      internalID: -8234364936481813566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1104
+        width: 234
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450b5b040ca6d0c20800000000000000
+      internalID: 3174310686317981780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1104
+        width: 235
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02bad288cbd77620800000000000000
+      internalID: 2771925749905142283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 1104
+        width: 234
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1223b446094aa1b20800000000000000
+      internalID: 3105975833090273825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1104
+        width: 243
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a581e176029020560800000000000000
+      internalID: 7278389982557771866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 630
+        width: 322
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f207b34abd2719e0800000000000000
+      internalID: -1650800460384763150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 630
+        width: 355
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04ffda9eed136dc0800000000000000
+      internalID: -3647038362602179569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 630
+        width: 334
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981ab2655012d1b80800000000000000
+      internalID: -8422539421308706423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 630
+        width: 460
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f74462d708389d00800000000000000
+      internalID: 979594525198796786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 144
+        width: 292
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767bf91ba4b099280800000000000000
+      internalID: -9036178761906669721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 157
+        width: 241
+        height: 331
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692cffdc42670e360800000000000000
+      internalID: 7196882104985043606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 173
+        width: 292
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d18ee992a890080800000000000000
+      internalID: -9220686850700075722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 168
+        width: 328
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e517f34616f166c00800000000000000
+      internalID: 893436079233790302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Warrior Sprite-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 167
+        width: 356
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8522b67a771bc7fb0800000000000000
+      internalID: -4648645587885153704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 747b755aefb9e594fb61f264c8e5ce7a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Warrior Sprite-Photoroom_1: 3174310686317981780
+      Female Warrior Sprite-Photoroom_10: 7196882104985043606
+      Female Warrior Sprite-Photoroom_11: -9220686850700075722
+      Female Warrior Sprite-Photoroom_12: 893436079233790302
+      Female Warrior Sprite-Photoroom_13: -4648645587885153704
+      Female Warrior Sprite-Photoroom_2: 2771925749905142283
+      Female Warrior Sprite-Photoroom_3: 3105975833090273825
+      Female Warrior Sprite-Photoroom_4: 7278389982557771866
+      Female Warrior Sprite-Photoroom_5: -1650800460384763150
+      Female Warrior Sprite-Photoroom_6: -3647038362602179569
+      Female Warrior Sprite-Photoroom_7: -8422539421308706423
+      Female Warrior Sprite-Photoroom_8: 979594525198796786
+      Female Warrior Sprite-Photoroom_9: -9036178761906669721
+      Female-Intro: -8234364936481813566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

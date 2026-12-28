@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90c4e1cdc02be8541b561e781f274110, type: 3}
+  m_Name: BoardData
+  m_EditorClassIdentifier: Assembly-CSharp::BoardData
+  timeInSeconds: 0
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - J
+    - Y
+    - R
+    - L
+    - C
+    - A
+    - X
+    - B
+    - F
+    - L
+  - Size: 10
+    Row:
+    - N
+    - B
+    - F
+    - E
+    - O
+    - G
+    - B
+    - D
+    - B
+    - Z
+  - Size: 10
+    Row:
+    - I
+    - S
+    - U
+    - X
+    - K
+    - I
+    - F
+    - I
+    - F
+    - O
+  - Size: 10
+    Row:
+    - W
+    - R
+    - V
+    - B
+    - G
+    - Z
+    - P
+    - Q
+    - A
+    - U
+  - Size: 10
+    Row:
+    - K
+    - O
+    - R
+    - E
+    - B
+    - V
+    - V
+    - Z
+    - I
+    - M
+  - Size: 10
+    Row:
+    - M
+    - S
+    - Z
+    - Z
+    - B
+    - L
+    - F
+    - K
+    - E
+    - N
+  - Size: 10
+    Row:
+    - N
+    - B
+    - E
+    - N
+    - X
+    - O
+    - E
+    - A
+    - Y
+    - J
+  - Size: 10
+    Row:
+    - V
+    - I
+    - T
+    - C
+    - D
+    - D
+    - K
+    - N
+    - C
+    - G
+  - Size: 10
+    Row:
+    - U
+    - K
+    - Q
+    - M
+    - R
+    - E
+    - D
+    - B
+    - G
+    - I
+  - Size: 10
+    Row:
+    - K
+    - Q
+    - H
+    - W
+    - P
+    - C
+    - H
+    - C
+    - I
+    - C
+  SearchingWords:
+  - word: FIFO
+  - word: BUBBLE
